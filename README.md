@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm Kyle.
 
-<!--
-**kmaletigio/kmaletigio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently a student learning programming, focusing on C, C++, and Assembly.
 
-Here are some ideas to get you started:
+I build simple programs and practice problems as I improve my skills step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work here includes basic exercises, small projects, and experiments while learning new concepts.
+
+I'm still in the process of learning, so this repository reflects my progress over time.
+
+If you want to explore, feel free to check my code.
+
+Fun facts:
+
+* I love cats and dogs
+* One Piece is my favorite anime
+* Hobbies: Anime, Gym, Running
